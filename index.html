@@ -71,44 +71,6 @@
             color: #ffffff;
         }
 
-        /* 作者列表样式 */
-        .authors {
-            font-size: 1.2rem;
-            margin-bottom: 15px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px 20px;
-        }
-        .author {
-            color: var(--accent-color);
-            font-weight: 500;
-        }
-        .author sup {
-            color: #9aa0a6;
-            margin-left: 2px;
-        }
-
-        /* 机构列表样式 */
-        .institutions {
-            font-size: 1rem;
-            color: #9aa0a6;
-            margin-bottom: 15px;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px 25px;
-        }
-        .institution sup {
-            margin-right: 3px;
-        }
-
-        /* 脚注 (共同一作等) */
-        .footnotes {
-            font-size: 0.9rem;
-            color: #7a7f85;
-            margin-bottom: 30px;
-        }
 
         /* 快捷按钮 (Paper, Code 等) */
         .action-buttons {
@@ -321,44 +283,17 @@
             .publication-title { font-size: 2rem; }
             .results-container-flex { flex-direction: column; }
             .comparison-grid { grid-template-columns: 1fr; }
-            .authors { font-size: 1.05rem; }
         }
     </style>
 </head>
 <body>
 
-    <!-- 标题与作者区域 -->
+    <!-- 标题区域 -->
     <section class="hero">
         <div class="container">
             <h1 class="publication-title">Dynamically Evolved Agentic Video Storytelling</h1>
             
-            <!-- 作者列表 -->
-            <div class="authors">
-                <span class="author">Sitong Su<sup>2*</sup></span>
-                <span class="author">Ziyang Fan<sup>1*</sup></span>
-                <span class="author">Gan Liu<sup>2</sup></span>
-                <span class="author">Jing Cai<sup>2</sup></span>
-                <span class="author">Keyu Chen<sup>1</sup></span>
-                <span class="author">Yunxin Li<sup>1</sup></span>
-                <span class="author">Dawei Li<sup>1</sup></span>
-                <span class="author">Yancheng He<sup>2</sup></span>
-                <span class="author">Baotian Hu<sup>1</sup></span>
-                <span class="author">Zhuotao Tian<sup>1,3&dagger;</sup></span>
-                <span class="author">Min Zhang<sup>1</sup></span>
-            </div>
 
-            <!-- 机构列表 -->
-            <div class="institutions">
-                <span class="institution"><sup>1</sup>Harbin Institute of Technology, Shenzhen</span>
-                <span class="institution"><sup>2</sup>Independent Researchers</span>
-                <span class="institution"><sup>3</sup>Shenzhen Loop Area Institute</span>
-            </div>
-
-            <!-- 脚注说明 -->
-            <div class="footnotes">
-                <span><sup>*</sup>Equal Contribution</span> &nbsp;&nbsp;|&nbsp;&nbsp;
-                <span><sup>&dagger;</sup>Corresponding Author</span>
-            </div>
 
             <!-- 快捷按钮 (可自行修改 href 链接) -->
             <div class="action-buttons">
